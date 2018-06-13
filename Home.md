@@ -14,4 +14,4 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 2. No support for auth requests and messages from outside of roster. Messages from such contacts will be displayed as unread and can't be read until contact is added to the roster
 3. Sometimes displays an incomplete chat history. Having received first and last of a stream of notifications, it might lose middle section in some cases. We're working on it
 
-For any other encountered issues, please use [this](../issues) issue tracker. 
+For any other encountered issues, please use [this](../issues) issue tracker. It would be best if you provide a detailed instruction how to reproduce encountered issues. Videos of weird behaviour are cool, too. 
