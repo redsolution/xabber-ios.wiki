@@ -8,6 +8,10 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 
 3. Xabber for iOS uses [Background Update](https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/CreatingtheNotificationPayload.html) Notifications, that have an advantage over **alert** type notifications is that they do not deliver any readable content over Apple's services. The downside is that they are less reliable. Currently used notifications can also be turned off if a user swipes the app. This can be remedied only by using a more reliable VoIP background notifications, which we plan to do, eventually.
 
+## Joining Beta Testers
+
+We're using a TestFlight service by Apple for beta testing. To join beta testing, please follow this [link](https://testflight.apple.com/join/s5uARgJ6). 
+
 ## Known issues
 
 1. Background work can be disabled by swiping it away from recent apps
