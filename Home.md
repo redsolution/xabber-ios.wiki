@@ -2,7 +2,7 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 
 ## Preface
 
-1. Xabber for iOS is a very incomplete product at the moment. It does not have proper support for such XMPP features as authorization requests. We don't support sending media, e2ee, etc. The goal of this stage is to establish a reliable connection between client and server. 
+1. Xabber for iOS is a very incomplete product at the moment. It does not have proper support for such XMPP features as authorization requests. We DO support sending media and VoIP calls, but e2ee is currently not supported. The goal of this stage is to establish a reliable connection between client and server. 
 
 2. Xabber does support Message Archive (XEP-313), Message Carbons (XEP-0280), Push notifications (XEP-0357). We aim to achieve full sync between more mature clients such as [Xabber for Web](https://github.com/redsolution/xabber-web) or [Xabber for Android](https://github.com/redsolution/xabber-android), that make emphasis on recent user conversations. Ideally working iOS client should have exactly same conversation list as other clients, and should act in sync with them, as much as it is possible with push notifications.
 
