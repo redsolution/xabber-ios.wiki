@@ -10,7 +10,7 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 
 ## Joining Beta Testers
 
-[Instructions](/preview) on joining beta testing. 
+[Instructions](./preview) on joining beta testing. 
 
 ## Known issues
 
