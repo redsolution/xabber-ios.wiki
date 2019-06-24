@@ -1,1 +1,1 @@
-preview
+We're using a TestFlight service by Apple for beta testing. To join beta testing, please follow this [link](https://testflight.apple.com/join/s5uARgJ6). 
