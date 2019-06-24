@@ -10,6 +10,8 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 
 ## Joining Beta Testers
 
+</preview>
+
 We're using a TestFlight service by Apple for beta testing. To join beta testing, please follow this [link](https://testflight.apple.com/join/s5uARgJ6). 
 
 ## Known issues
