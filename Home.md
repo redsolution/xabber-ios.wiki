@@ -14,8 +14,8 @@ Welcome to the xabber-ios wiki! Here are some notes regarding current testing st
 
 ## Known issues
 
-1. Background work can be disabled by swiping it away from recent apps
-2. No support for auth requests and messages from outside of roster. Messages from such contacts will be displayed as unread and can't be read until contact is added to the roster
-3. Sometimes displays an incomplete chat history. Having received first and last of a stream of notifications, it might lose middle section in some cases. We're working on it
+1. Incoming chat requests are not finished, so they work buggy
+2. App often crashes, this is normal at this stage, causes are known. Bugs will be fixed when we'll get back working onto relevant part of an app
+3. Many features are not yet implemented, have patience, we're doing the best we can. If you have no patience and have some extra funds, donate to our [crowdfunding](https://patreon.com/xabber) campaign. Maybe we'll be able to bring in more developers and speed up things. 
 
 For any other encountered issues, please use [this](../issues) issue tracker. It would be best if you provide a detailed instruction how to reproduce encountered issues. Videos of weird behaviour are cool, too. 
